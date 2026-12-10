@@ -1,0 +1,17 @@
+{
+  "name": "the-escl-website",
+  "version": "2.0.0",
+  "description": "Eclipse Spam Challenge List - A Geometry Dash level list website",
+  "type": "module",
+  "scripts": {
+    "dev": "npx serve .",
+    "preview": "npx serve .",
+    "test": "echo \"No tests specified\""
+  },
+  "keywords": ["geometry-dash", "spam-challenge", "list"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.4.1"
+  }
+}
